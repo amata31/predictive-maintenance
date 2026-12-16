@@ -1,0 +1,182 @@
+# Predictive Maintenance — Machine Learning Engineering
+
+An end-to-end machine learning solution for predicting
+machine failures using telemetry and operational error logs.
+
+The project emphasizes reproducibility, modular software
+design, real-time inference, containerized deployment,
+and operational monitoring.
+
+## Model Performance
+
+The Random Forest classifier predicts machine failures
+within a 24-hour horizon.
+
+| Metric | Test |
+|---|---:|
+| Accuracy | 99.90% |
+| Precision | 95.51% |
+| Recall | 99.43% |
+| F1-score | 97.43% |
+| ROC-AUC | 0.9998 |
+| Average Precision | 0.9898 |
+
+## Repository Structure
+
+```text
+predictive_maintenance/
+├── api/
+│   └── main.py
+├── src/
+│   ├── data.py
+│   ├── features.py
+│   ├── train.py
+│   └── inference.py
+├── models/
+├── notebooks/
+│   └── predictive_maintenance_analysis.ipynb
+├── docs/
+│   ├── technical_design.md
+│   └── technical_report.md
+├── tests/
+│   └── test_inference.py
+├── demo.py
+├── requirements.txt
+├── Dockerfile
+├── .dockerignore
+├── .gitignore
+└── README.md
+```
+
+## Dataset
+
+Microsoft Azure Predictive Maintenance Dataset:
+
+https://www.kaggle.com/datasets/arnabbiswas1/microsoft-azure-predictive-maintenance
+
+The dataset is automatically downloaded using KaggleHub.
+Manual data acquisition is not required.
+
+## Installation
+
+Python 3.12 is recommended.
+
+Run the following commands from the repository root.
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Training Pipeline
+
+To reproduce the training and evaluation process:
+
+```bash
+python -m src.train
+```
+
+The pipeline performs data acquisition, preprocessing,
+target construction, feature engineering, temporal
+splitting, model training, evaluation, and serialization.
+
+The resulting model artifact is saved in:
+
+```text
+models/predictive_maintenance.joblib
+```
+
+## Local API Deployment
+
+Once the model artifact is available, start the API:
+
+```bash
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
+## Docker Deployment
+
+Alternatively, build the Docker image:
+
+```bash
+docker build -t predictive-maintenance:1.0.0 .
+```
+
+Run the container:
+
+```bash
+docker run --rm --name maintenance-api -p 127.0.0.1:8000:8000 predictive-maintenance:1.0.0
+```
+
+Ensure that port 8000 is available before starting the
+container.
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /health | Service health and model version |
+| POST | /predict | Machine failure prediction |
+| GET | /metrics | Operational monitoring |
+| GET | /docs | Interactive API documentation |
+
+Interactive documentation:
+
+http://localhost:8000/docs
+
+## Inference Demonstration
+
+With either the local API or the Docker container running,
+open a separate terminal and execute:
+
+```bash
+python demo.py
+```
+
+The demonstration sends historical observations from
+the test period to simulate a real-time prediction request.
+
+Each request requires 24 consecutive hourly telemetry
+measurements and the corresponding error records for
+a single machine.
+
+## Monitoring
+
+Operational metrics are available at:
+
+http://localhost:8000/metrics
+
+The service monitors request counts, successful and
+failed requests, average latency, and model version.
+
+Metrics are stored in memory and reset upon restart.
+
+## Automated Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Tests cover valid inference, insufficient observation
+history, and unknown error types.
+
+## Documentation
+
+- [Technical Design Document](docs/technical_design.md)
+- [Technical Report](docs/technical_report.md)
+- [Exploratory Analysis](notebooks/predictive_maintenance_analysis.ipynb)
+
+## Limitations
+
+This implementation is a functional deployment prototype.
+
+Further development includes persistent monitoring,
+data drift detection, probability calibration, automated
+retraining, CI/CD, and validation using real industrial data.
+
+The current dataset is synthetic, and its latest available
+version is retrieved through KaggleHub rather than a
+fixed dataset version.
+
+## Author
+
+Aurora Mata Sánchez
