@@ -108,16 +108,16 @@ the corresponding operational error records.
 
 ## 7. Monitoring
 
-The implemented monitoring system records:
+The monitoring system tracks:
 
-- Total prediction requests.
-- Successful and failed requests.
+- Total, successful, and failed prediction requests.
 - Average response latency.
-- HTTP status codes.
-- Deployed model version.
 
-Metrics are maintained in memory and reset when the
-service restarts.
+HTTP status codes are recorded in the server logs, and the
+deployed model version is retrieved from the model metadata.
+
+Request counters and accumulated latency are stored in memory
+and reset when the service restarts.
 
 ## 8. Maintainability and Reproducibility
 
