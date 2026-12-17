@@ -28,6 +28,17 @@ flowchart TD
     H --> M
     M --> N[Prediction Response]
     J --> O[Operational Monitoring]
+
+classDef training fill:#DBEAFE,stroke:#3B82F6,color:#1E3A8A
+classDef artifact fill:#F3E8FF,stroke:#9333EA,color:#581C87
+classDef inference fill:#DCFCE7,stroke:#16A34A,color:#14532D
+classDef monitoring fill:#FEF3C7,stroke:#D97706,color:#78350F
+
+class A,B,C,D,E,F,G training
+class H artifact
+class I,J,K,L,M,N inference
+class O monitoring
+
 ```
 
 ## 3. System Components
