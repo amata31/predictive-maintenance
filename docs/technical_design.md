@@ -6,7 +6,7 @@ The system predicts machine failures within a configurable
 24-hour horizon using telemetry and operational error logs.
 
 The architecture prioritizes reproducibility, modularity,
-maintainability, and real-time inference.
+maintainability, and on demand inference.
 
 ## 2. System Architecture
 
