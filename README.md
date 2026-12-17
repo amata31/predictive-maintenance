@@ -7,19 +7,6 @@ The project emphasizes reproducibility, modular software
 design, real-time inference, containerized deployment,
 and operational monitoring.
 
-## Model Performance
-
-The Random Forest classifier predicts machine failures
-within a 24-hour horizon.
-
-| Metric | Test |
-|---|---:|
-| Accuracy | 99.90% |
-| Precision | 95.51% |
-| Recall | 99.43% |
-| F1-score | 97.43% |
-| ROC-AUC | 0.9998 |
-| Average Precision | 0.9898 |
 
 ## Repository Structure
 
@@ -161,9 +148,9 @@ history, and unknown error types.
 
 ## Documentation
 
-- [Technical Design Document](docs/technical_design.md)
-- [Technical Report](docs/technical_report.md)
-- [Exploratory Analysis](notebooks/predictive_maintenance_analysis.ipynb)
+- [Technical Design](docs/technical_design.md): System architecture, data flow, and deployment design.
+- [Technical Report](docs/technical_report.md): Model performance, experimental results, limitations, and future improvements.
+- [Exploratory Analysis](notebooks/predictive_maintenance_analysis.ipynb): Data exploration, feature engineering, model development, and evaluation.
 
 ## Limitations
 
