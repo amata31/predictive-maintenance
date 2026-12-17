@@ -72,6 +72,11 @@ The resulting model artifact is saved in:
 models/predictive_maintenance.joblib
 ```
 
+> **Note:** Docker deployment is recommended for reproducibility
+> and environment consistency. Local API deployment is provided
+> for development and debugging purposes.
+
+
 ## Local API Deployment
 
 Once the model artifact is available, start the API:
