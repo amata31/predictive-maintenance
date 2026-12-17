@@ -104,7 +104,7 @@ the corresponding operational error records.
 | GET | /health | Service health and model version |
 | POST | /predict | Real-time failure prediction |
 | GET | /metrics | Operational monitoring metrics |
-| GET | /docs | Interactive API documentation |
+| GET | /docs | Automatically generated interactive API documentation |
 
 ## 7. Monitoring
 
