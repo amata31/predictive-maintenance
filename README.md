@@ -177,6 +177,10 @@ The current dataset is synthetic, and its latest available
 version is retrieved through KaggleHub rather than a
 fixed dataset version.
 
+Future work includes evaluating maintenance history and machine
+characteristics, exploring alternative features, and optimizing
+model hyperparameters.
+
 ## Author
 
 Aurora Mata Sánchez
