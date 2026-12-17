@@ -94,9 +94,12 @@ maintainable machine learning system.
 - Validate generalization using real industrial data.
 - Evaluate performance at the failure-event level.
 - Assess probability calibration.
+- Evaluate additional features and optimize model hyperparameters.
+- Implement automated telemetry ingestion from multiple machines.
 - Implement persistent monitoring and data drift detection.
 - Automate retraining and model version management.
 - Introduce CI/CD, authentication, and load testing.
+
 
 ## 9. Conclusion
 
