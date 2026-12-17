@@ -131,6 +131,10 @@ Each request requires 24 consecutive hourly telemetry
 measurements and the corresponding error records for
 a single machine.
 
+To generate predictions for a different machine, modify the
+`MACHINE_ID` variable in `demo.py` (1–100). No model retraining
+or service restart is required.
+
 ## Monitoring
 
 Operational metrics are available at:
