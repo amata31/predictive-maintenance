@@ -157,7 +157,7 @@ history, and unknown error types.
 - [Technical Report](docs/technical_report.md): Model performance, experimental results, limitations, and future improvements.
 - [Exploratory Analysis](notebooks/predictive_maintenance_analysis.ipynb): Data exploration, feature engineering, model development, and evaluation.
 
-## Limitations
+## Limitations and Future Work
 
 The current implementation provides a functional deployment prototype.
 
@@ -166,6 +166,8 @@ Future deployment improvements include persistent monitoring, data drift detecti
 Further model development includes evaluating maintenance history and machine characteristics, exploring alternative features, probability calibration, and hyperparameter optimization.
 
 The current dataset is synthetic and retrieved through KaggleHub without a fixed dataset version. Future work should address dataset versioning and validation using real industrial data.
+
+Automated telemetry ingestion from multiple machines is planned as a future improvement.
 
 ## Author
 
