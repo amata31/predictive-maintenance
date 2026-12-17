@@ -102,6 +102,17 @@ flowchart TD
     end
 
     E -->|JSON Response| G[Failure Risk Prediction]
+
+
+ classDef client fill:#F1F5F9,stroke:#64748B,color:#334155
+    classDef inference fill:#DCFCE7,stroke:#16A34A,color:#14532D
+    classDef model fill:#F3E8FF,stroke:#9333EA,color:#581C87
+    classDef monitoring fill:#FEF3C7,stroke:#D97706,color:#78350F
+
+    class A,G client
+    class B,C,D inference
+    class E model
+    class F monitoring
 ```
 
 The model is loaded once at application startup.
