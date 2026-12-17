@@ -159,13 +159,8 @@ prototype rather than a complete production system.
 
 Future improvements include:
 
-- Persistent monitoring and alerting.
-- Data drift and model performance monitoring.
+- CI/CD integration for automated testing and deployment.
+- Persistent monitoring and data drift detection.
 - Automated model retraining and version management.
-- CI/CD integration.
-- Persistent storage of incoming telemetry.
-- Authentication and access control.
-- Load and scalability testing.
-- Validation using real industrial data.
-
+- Load testing and validation using real industrial data.
 
