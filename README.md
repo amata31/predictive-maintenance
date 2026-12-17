@@ -154,19 +154,13 @@ history, and unknown error types.
 
 ## Limitations
 
-This implementation is a functional deployment prototype.
+The current implementation provides a functional deployment prototype.
 
-Further development includes persistent monitoring,
-data drift detection, probability calibration, automated
-retraining, CI/CD, and validation using real industrial data.
+Future deployment improvements include persistent monitoring, data drift detection, automated retraining, and CI/CD integration.
 
-The current dataset is synthetic, and its latest available
-version is retrieved through KaggleHub rather than a
-fixed dataset version.
+Further model development includes evaluating maintenance history and machine characteristics, exploring alternative features, probability calibration, and hyperparameter optimization.
 
-Future work includes evaluating maintenance history and machine
-characteristics, exploring alternative features, and optimizing
-model hyperparameters.
+The current dataset is synthetic and retrieved through KaggleHub without a fixed dataset version. Future work should address dataset versioning and validation using real industrial data.
 
 ## Author
 
