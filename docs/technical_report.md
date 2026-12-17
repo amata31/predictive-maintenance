@@ -91,15 +91,20 @@ maintainable machine learning system.
 
 ## 8. Limitations and Next Steps
 
+### Machine Learning
 - Validate generalization using real industrial data.
 - Evaluate performance at the failure-event level.
 - Assess probability calibration.
 - Evaluate additional features and optimize model hyperparameters.
+
+### ML Engineering
 - Implement automated telemetry ingestion from multiple machines.
+- Introduce authentication and load testing.
+
+### MLOps
 - Implement persistent monitoring and data drift detection.
 - Automate retraining and model version management.
-- Introduce CI/CD, authentication, and load testing.
-
+- Introduce CI/CD integration.
 
 ## 9. Conclusion
 
